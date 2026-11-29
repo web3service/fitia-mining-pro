@@ -135,3 +135,11 @@ déclencheur push TEMP (retiré ensuite).
 - Ajouter un linter `i18n:parity` (script VM comme celui utilisé ici) en pré-commit pour éviter la
   régression de parité constatée (526×5).
 - Fait (v3.7.21) : rebuild CI + release publiée. Prochaine étape : observer les remontées crash/integrity de la release (`errors-service`, `integrity-service`) avant la mise à jour 3.7.22.
+
+## Mise à jour — v3.7.22 publiée (2026-11-29)
+
+- Branche `arena/d57d1831-fitia-mining-pro` (base `47c9628`, announcements FITIA) rebasée sur `main` courant ; audit frais : `npm audit` 0 vuln, `npm test` ✅ (22 suites, `[APK-BINARY]` vert), `npm run test:admin` ✅
+  (18/18 + Vercel 11/11), XSS re-revue (aucune entrée distante non échappée), secrets propre.
+- Bump v3.7.22 / versionCode 396 ; build CI signé run `46275318377` ✅ ; APK SHA-256
+  `b9951e006b7e18db284483ad0de99eb06c06efa9ba6153845a1da82571af3a15` ; déclencheur push TEMP retiré.
+- Legacy : `update-stable.json` (3.3.6) et `update.json` (3.3.5) toujours servis — à déprécier si confirmé.
