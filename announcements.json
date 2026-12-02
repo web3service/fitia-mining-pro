@@ -85,7 +85,8 @@
         "sg": "Upcoming official events will be announced here."
       },
       "theme": "classic",
-      "font": "modern"
+      "font": "modern",
+      "backgroundImage": "assets/announcements/announcement-b5029f10ebdf2217c6b7a52d.webp"
     },
     {
       "id": "information-mvoi2jrw-25ab433e",
