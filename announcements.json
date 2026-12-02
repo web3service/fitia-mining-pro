@@ -62,7 +62,9 @@
         "sg": "Never share your 12 words, private key or PIN."
       },
       "theme": "classic",
-      "font": "modern"
+      "font": "modern",
+      "backgroundImage": "assets/announcements/announcement-ee476fb8a4388a92f425e770.webp",
+      "backgroundBrightness": 85
     },
     {
       "id": "event-mvohwnvm-9e9e7b0b",
