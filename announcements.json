@@ -135,6 +135,25 @@
       "font": "mono",
       "backgroundImage": "assets/announcements/announcement-c650183a0f89bf9f15156d5f.webp",
       "backgroundPosition": "top"
+    },
+    {
+      "id": "information-mx5dpsmm-4324f3e4",
+      "category": "information",
+      "enabled": true,
+      "title": {
+        "fr": "Partenaires",
+        "en": "Partners",
+        "de": "Partner"
+      },
+      "message": {
+        "fr": "Rendez-vous le 19 Décembre",
+        "en": "See you on December 19th",
+        "de": "Wir sehen uns am 19. Dezember."
+      },
+      "theme": "classic",
+      "font": "modern",
+      "backgroundImage": "assets/announcements/announcement-cb85cc8ee76af0d0e873a15f.webp",
+      "backgroundBrightness": 85
     }
   ]
 }
