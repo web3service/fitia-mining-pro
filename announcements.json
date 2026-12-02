@@ -116,8 +116,8 @@
       },
       "theme": "violet",
       "font": "elegant",
-      "backgroundImage": "assets/announcements/announcement-b5c16d7e0818902e027a571d.webp",
-      "backgroundDim": 20
+      "backgroundImage": "assets/announcements/announcement-b5029f10ebdf2217c6b7a52d.webp",
+      "backgroundBrightness": 85
     },
     {
       "id": "information-mwrsnwuk-b3fa4b17",
