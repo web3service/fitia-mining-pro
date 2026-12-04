@@ -6,21 +6,17 @@
       "category": "information",
       "enabled": false,
       "title": {
-        "fr": "Annonces officielles",
-        "en": "Official announcements",
-        "de": "Offizielle Ankündigungen",
-        "zh": "官方公告",
-        "sg": "Official announcements"
+        "fr": "Anniversaire",
+        "en": "Feier"
       },
       "message": {
-        "fr": "Retrouvez ici les nouveautés et informations importantes de FITIA PRO.",
-        "en": "Find FITIA PRO news and important information here.",
-        "de": "Hier finden Sie Neuigkeiten und wichtige Informationen zu FITIA PRO.",
-        "zh": "在这里查看 FITIA PRO 的最新消息和重要信息。",
-        "sg": "Find FITIA PRO news and important information here."
+        "fr": "Anniversaire",
+        "en": "Feier"
       },
       "theme": "classic",
-      "font": "modern"
+      "font": "modern",
+      "backgroundImage": "assets/announcements/announcement-17c96b6245d2c70c3712e2d3.webp",
+      "backgroundBrightness": 85
     },
     {
       "id": "official-events",
