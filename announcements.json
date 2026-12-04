@@ -21,7 +21,7 @@
     {
       "id": "official-events",
       "category": "information",
-      "enabled": false,
+      "enabled": true,
       "title": {
         "fr": "FITIA Banque",
         "en": "FITIA Bank",
