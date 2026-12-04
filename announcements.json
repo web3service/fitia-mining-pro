@@ -90,16 +90,22 @@
     },
     {
       "id": "information-mvoi2jrw-25ab433e",
-      "category": "information",
+      "category": "promotion",
       "enabled": false,
       "title": {
-        "fr": "FTA Promotionnel"
+        "fr": "Joyeux Noël",
+        "en": "Merry Christmas",
+        "de": "Frohe Weihnachten"
       },
       "message": {
-        "fr": "Événements FTA Promotionnel à ne pas manquer"
+        "fr": "Joyeux Noël à tous la communauté FITIA PRO",
+        "en": "Merry Christmas to all the FITIA PRO community",
+        "de": "Frohe Weihnachten an die gesamte FITIA PRO Community!"
       },
       "theme": "classic",
-      "font": "modern"
+      "font": "elegant",
+      "backgroundImage": "assets/announcements/announcement-4ea383f8b1342de4c8c0ed54.webp",
+      "backgroundBrightness": 85
     },
     {
       "id": "information-mvoq3w03-c03b8486",
