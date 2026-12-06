@@ -18,10 +18,12 @@
       "id": "badge-mvolv38x-2ba615c5",
       "targetType": "machine",
       "targetId": 0,
-      "variant": "badge",
+      "variant": "gift",
       "animated": true,
       "label": {
-        "fr": "Promo"
+        "fr": "Joyeux Noël",
+        "en": "Merry Christmas",
+        "de": "Frohe Weihnachten"
       }
     },
     {
