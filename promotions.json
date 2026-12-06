@@ -41,7 +41,7 @@
     {
       "id": "badge-mvom4lse-3d8aefb6",
       "targetType": "battery",
-      "targetId": 0,
+      "targetId": 1,
       "variant": "snow",
       "animated": true,
       "label": {
