@@ -49,6 +49,18 @@
         "en": "Merry Christmas",
         "de": "Frohe Weihnachten"
       }
+    },
+    {
+      "id": "snow-mxbqntcj-d1d74738",
+      "targetType": "battery",
+      "targetId": 2,
+      "variant": "snow",
+      "animated": true,
+      "label": {
+        "fr": "Joyeux Noël",
+        "en": "Merry Christmas",
+        "de": "Frohe Weihnachten"
+      }
     }
   ]
 }
