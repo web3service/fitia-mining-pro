@@ -42,10 +42,12 @@
       "id": "badge-mvom4lse-3d8aefb6",
       "targetType": "battery",
       "targetId": 0,
-      "variant": "badge",
+      "variant": "snow",
       "animated": true,
       "label": {
-        "fr": "Promo"
+        "fr": "Joyeux Noël",
+        "en": "Merry Christmas",
+        "de": "Frohe Weihnachten"
       }
     }
   ]
