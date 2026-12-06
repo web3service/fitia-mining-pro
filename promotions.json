@@ -30,10 +30,12 @@
       "id": "badge-mvom0ihr-e1b187b7",
       "targetType": "machine",
       "targetId": 1,
-      "variant": "badge",
+      "variant": "snow",
       "animated": true,
       "label": {
-        "fr": "Promo"
+        "fr": "Joyeux Noël",
+        "en": "Merry Christmas",
+        "de": "Frohe Weihnachten"
       }
     },
     {
