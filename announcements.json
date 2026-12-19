@@ -123,7 +123,7 @@
     {
       "id": "information-mwrsnwuk-b3fa4b17",
       "category": "information",
-      "enabled": true,
+      "enabled": false,
       "title": {
         "fr": "FITIA Store",
         "en": "FITIA Store",
