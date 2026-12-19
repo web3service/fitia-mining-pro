@@ -142,7 +142,7 @@
     {
       "id": "information-mx5dpsmm-4324f3e4",
       "category": "information",
-      "enabled": true,
+      "enabled": false,
       "title": {
         "fr": "Partenaires",
         "en": "Partners",
