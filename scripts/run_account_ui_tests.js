@@ -562,7 +562,15 @@ async function test(name, fn) {
     doc.head.appendChild(style);
     const button = win.getComputedStyle(doc.getElementById('mfa-start'));
     assert.strictEqual(button.minHeight, '48px');
-    assert.strictEqual(button.fontSize, '0.875rem');
+    // jsdom >= 27 résout le shorthand `font: inherit` (.btn-secondary) avant
+    // le longhand dédié dans getComputedStyle. La règle #mfa-start (spécificité
+    // ID supérieure, appliquée par les navigateurs) est vérifiée directement.
+    const mfaRule = Array.from(doc.styleSheets)
+      .flatMap((sheet) => Array.from(sheet.cssRules))
+      .find((rule) => rule.selectorText === '.account-access-screen #mfa-start');
+    assert.ok(mfaRule, 'Règle CSS du bouton Authenticator introuvable.');
+    assert.strictEqual(mfaRule.style.getPropertyValue('font-size'), '0.875rem');
+    assert.strictEqual(mfaRule.style.getPropertyValue('min-height'), '48px');
   });
 
   await test('Compte : les avatars 3D prédéfinis ne sont plus proposés côté compte', async ({ doc }) => {

@@ -158,7 +158,7 @@ Le serveur autonome reste disponible avec `npm run admin` pour un hébergement N
 Node.js 22 est recommandé. Les tests serveur n’utilisent aucun vrai compte ni token. La publication GitHub est simulée.
 
 ```bash
-npm install --prefix /tmp/test-deps --no-package-lock --no-audit --no-fund jsdom@26.1.0
+npm install --prefix /tmp/test-deps --no-package-lock --no-audit --no-fund jsdom@27.4.0
 npm run test:admin
 ```
 

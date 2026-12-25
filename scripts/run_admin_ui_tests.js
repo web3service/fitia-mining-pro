@@ -28,6 +28,12 @@ const writes = [];
 let promotionManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'promotions.json'), 'utf8'));
 // La visibilité éditoriale réelle varie : ce scénario part d’un état connu sans la modifier dans le dépôt.
 promotionManifest.hiddenShopItems = { machine: [], battery: [] };
+// Le scénario crée une décoration batterie n°2 puis la déplace en n°3 : on retire
+// du fixture les décorations réelles occupant ces deux articles (sinon le rejet
+// « déjà une décoration » bloque le scénario), sans modifier le fichier publié.
+promotionManifest.promotions = promotionManifest.promotions.filter((promotion) => (
+  !(promotion.targetType === 'battery' && [1, 2].includes(promotion.targetId))
+));
 const initialPromotionCount = promotionManifest.promotions.length;
 let promotionRevision = 'revision-promotion-initiale';
 const promotionWrites = [];
