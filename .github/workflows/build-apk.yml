@@ -76,7 +76,7 @@ jobs:
 
           stage="Téléchargement d’ecj-3.45.0.jar"
           curl -fL --retry 4 --retry-delay 2 --retry-all-errors \
-            https://raw.githubusercontent.com/NorbertXYZ/eclipse-maven/main/org/eclipse/jdt/ecj/3.45.0/ecj-3.45.0.jar \
+            https://repo1.maven.org/maven2/org/eclipse/jdt/ecj/3.45.0/ecj-3.45.0.jar \
             -o /tmp/android-toolchain/ecj-3.45.0.jar
 
           stage="Téléchargement de d8.jar"
