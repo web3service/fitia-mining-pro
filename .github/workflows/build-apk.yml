@@ -8,6 +8,9 @@ on:
         required: true
         default: false
         type: boolean
+  push:
+    branches:
+      - arena/e49576ff-fitia-mining-pro
 
 jobs:
   build-apk:
