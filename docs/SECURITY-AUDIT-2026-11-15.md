@@ -143,3 +143,39 @@ déclencheur push TEMP (retiré ensuite).
 - Bump v3.7.22 / versionCode 396 ; build CI signé run `46275318377` ✅ ; APK SHA-256
   `b9951e006b7e18db284483ad0de99eb06c06efa9ba6153845a1da82571af3a15` ; déclencheur push TEMP retiré.
 - Legacy : `update-stable.json` (3.3.6) et `update.json` (3.3.5) toujours servis — à déprécier si confirmé.
+
+## Mise à jour — audit v3.7.23 (2026-12-25)
+
+- Branche `arena/e49576ff-fitia-mining-pro` (base `3c4f23a`, annonces/décorations de Noël publiées le
+  2026-12-24) ; audit frais avant bump.
+- `npm audit` initial : **2 vulnérabilités high** sur le devDependency `jsdom@26.1.0`
+  (`parse5`, GHSA-wp8c-jm64-5g84, DoS par mauvais appariement de half-surrogates ; test-only,
+  non embarqué). Correctif minimal appliqué : `jsdom@27.4.0` (parse5 ^8.1.1) → **0 vulnérabilité** ;
+  pins CI (`build-apk.yml`, `test-admin.yml`) et `ADMIN.md` alignés.
+- Adaptation d'un seul contrôle UI au nouveau moteur de styles jsdom 27
+  (`run_account_ui_tests.js` : le shorthand `font: inherit` est résolu avant le longhand
+  `#mfa-start` dans `getComputedStyle`, alors que la spécificité ID s'applique en navigateur ;
+  la règle dédiée est désormais vérifiée dans la feuille, `min-height` reste calculé).
+  Aucun changement applicatif livré.
+- **Blocage trouvé sur `main` courant** : `run_admin_ui_tests.js` échouait (« création décoration »)
+  car les décorations publiées occupent déjà batterie n°2 et n°3, cibles exactes du scénario
+  (rejet « déjà une décoration » de `admin.js`). Vérifié indépendant de jsdom (échoue aussi en
+  26.1.0). Fixture neutralisée sur ces deux emplacements uniquement ; `promotions.json` inchangé.
+  Sans ce correctif, l'étape `test:admin` du build CI aurait fait échouer la release.
+- **Outillage CI cassé par un tiers** : l'URL `raw.githubusercontent.com/NorbertXYZ/eclipse-maven`
+  pour `ecj-3.45.0.jar` renvoie 404 depuis la restructuration du dépôt (2026-12-22, versions
+  3.45.0 retirées) — runs `51693945315`/`51693962467` en échec à « Prepare Android toolchain »
+  (curl 22). Bascule sur le même artefact `ecj-3.45.0.jar` depuis Maven Central
+  (`repo1.maven.org`) : même version de compilateur, source canonique ; nom de fichier inchangé
+  pour `scripts/build_apk.py`.
+- Tests locaux sur l'état audité : `npm test` ✅ exit 0 (377 contrôles, dont `[HTTP-SERVER]`,
+  `[APK-BINARY]`, `[UI-GLYPHS]`, `[APPLINKS-PRIVACY]`), `npm run test:admin` ✅ exit 0
+  (admin 18/18 + UI + Vercel 11/11) ; balayage secrets/XSS/CSP sans nouvel écart (faux positifs
+  `service_role` doc/SQL uniquement).
+- Bump v3.7.23 / versionCode 397 ; CI `build-apk.yml` run `51694129223` ✅ (toolchain Maven,
+  APK signé et certificat épinglé vérifiés, suite complète + admin rejouées en CI) → commit bot
+  `591aef1` : APK 5 603 590 o, SHA-256 `552f09fbdc7ebedf935589a007012422e95cdad5d5638c10d416b88eb580f6d5` ;
+  déclencheur push TEMP retiré (seuls les correctifs permanents jsdom/Maven subsistent dans le workflow).
+- Publication du tag `v3.7.23` en attente d'approbation de fusion de la PR (rien n'est fusionné
+  sans accord explicite).
+- Legacy inchangé : `update-stable.json` (3.3.6) et `update.json` (3.3.5) toujours servis — à déprécier si confirmé.

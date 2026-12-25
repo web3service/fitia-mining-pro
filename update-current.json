@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 396,
-  "versionName": "3.7.22",
-  "apkUrl": "https://github.com/web3service/fitia-mining-pro/releases/download/v3.7.22/FITIA-PRO-Miner.apk",
-  "sha256": "b9951e006b7e18db284483ad0de99eb06c06efa9ba6153845a1da82571af3a15",
-  "notes": "Annonces FITIA mises à jour (informations, événements, sécurité). Installez la dernière version pour continuer à utiliser FITIA PRO."
+  "versionCode": 397,
+  "versionName": "3.7.23",
+  "apkUrl": "https://github.com/web3service/fitia-mining-pro/releases/download/v3.7.23/FITIA-PRO-Miner.apk",
+  "sha256": "552f09fbdc7ebedf935589a007012422e95cdad5d5638c10d416b88eb580f6d5",
+  "notes": "Annonces et décorations mises à jour (informations, événements, sécurité). Installez la dernière version pour continuer à utiliser FITIA PRO."
 }

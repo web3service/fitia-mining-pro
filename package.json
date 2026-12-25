@@ -1,6 +1,6 @@
 {
   "name": "fitia-mining-pro",
-  "version": "3.7.22",
+  "version": "3.7.23",
   "private": true,
   "description": "Application mobile autonome FITIA PRO MINER avec portefeuille Polygon chiffré (3 couches AES-256-GCM + AndroidKeyStore) et APK Android signé.",
   "main": "server.js",
@@ -33,8 +33,8 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "jsdom": "26.1.0",
-    "playwright-core": "1.65.0",
-    "@electric-sql/pglite": "0.3.14"
+    "@electric-sql/pglite": "0.3.14",
+    "jsdom": "27.4.0",
+    "playwright-core": "1.65.0"
   }
 }

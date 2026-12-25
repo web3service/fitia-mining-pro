@@ -33,7 +33,7 @@ jobs:
           set -euo pipefail
           python3 -m pip install pillow
           npm install --prefix /tmp/android-npm --no-package-lock --no-audit --no-fund aaptjs3@2.0.2 @postar/apktool-node@0.3.4
-          npm install --prefix /tmp/test-deps --no-package-lock --no-audit --no-fund jsdom@26.1.0
+          npm install --prefix /tmp/test-deps --no-package-lock --no-audit --no-fund jsdom@27.4.0
 
       - name: Prepare Android toolchain
         shell: bash
@@ -73,7 +73,7 @@ jobs:
 
           stage="Téléchargement d’ecj-3.45.0.jar"
           curl -fL --retry 4 --retry-delay 2 --retry-all-errors \
-            https://raw.githubusercontent.com/NorbertXYZ/eclipse-maven/main/org/eclipse/jdt/ecj/3.45.0/ecj-3.45.0.jar \
+            https://repo1.maven.org/maven2/org/eclipse/jdt/ecj/3.45.0/ecj-3.45.0.jar \
             -o /tmp/android-toolchain/ecj-3.45.0.jar
 
           stage="Téléchargement de d8.jar"
