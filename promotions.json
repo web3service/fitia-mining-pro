@@ -52,12 +52,12 @@
       "id": "snow-mxbqntcj-d1d74738",
       "targetType": "battery",
       "targetId": 2,
-      "variant": "snow",
+      "variant": "new",
       "animated": true,
       "label": {
-        "fr": "Joyeux Noël",
-        "en": "Merry Christmas",
-        "de": "Frohe Weihnachten"
+        "fr": "Bonne année 2027",
+        "en": "Happy New Year 2027",
+        "de": "Frohes Neues Jahr 2027"
       }
     }
   ]
