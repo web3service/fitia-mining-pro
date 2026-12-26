@@ -85,7 +85,7 @@
     {
       "id": "information-mvoi2jrw-25ab433e",
       "category": "promotion",
-      "enabled": true,
+      "enabled": false,
       "title": {
         "fr": "Joyeux Noël",
         "en": "Merry Christmas",
