@@ -26,12 +26,12 @@
       "id": "badge-mvom0ihr-e1b187b7",
       "targetType": "machine",
       "targetId": 1,
-      "variant": "snow",
+      "variant": "new",
       "animated": true,
       "label": {
-        "fr": "Joyeux Noël",
-        "en": "Merry Christmas",
-        "de": "Frohe Weihnachten"
+        "fr": "Bonne année 2027",
+        "en": "Happy New Year 2027",
+        "de": "Frohes Neues Jahr 2027"
       }
     },
     {
