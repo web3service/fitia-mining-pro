@@ -179,3 +179,30 @@ déclencheur push TEMP (retiré ensuite).
 - Publication du tag `v3.7.23` en attente d'approbation de fusion de la PR (rien n'est fusionné
   sans accord explicite).
 - Legacy inchangé : `update-stable.json` (3.3.6) et `update.json` (3.3.5) toujours servis — à déprécier si confirmé.
+
+## Mise à jour — audit v3.7.24 (2027-01-01)
+
+- Branche `arena/dae4b3fc-fitia-mining-pro` (base `efec386`, promotions mises à jour après la
+  v3.7.23) ; audit frais avant bump. Correctifs permanents de la v3.7.23 confirmés sur `main`
+  (jsdom 27.4.0, ecj Maven Central, fixture admin promotions).
+- `npm audit` : **0 vulnérabilité** dès l'installation sur l'état courant.
+- **Bombe à retardement de test corrigée** (`run_security_tests.js`, scénario `APP-ANNOUNCEMENTS`) :
+  l'annonce fixture « sûre » expirait le 2026-12-31 alors que `refresh()` filtre avec la date réelle ;
+  au 2027-01-01, le scénario ne trouvait plus aucune annonce valide (0 au lieu de 1) et la suite
+  sécurité tombait à 55/56 — ce qui aurait aussi fait échouer le build CI. Dates du fixture portées
+  à 2099 (expiration de l'annonce sûre, début de l'annonce « future »), sémantique inchangée pour
+  l'horloge forcée (`normalizeManifest` à date fixe) comme pour l'horloge réelle (`refresh`).
+  Aucun changement applicatif : le filtrage des annonces expirées est le comportement attendu.
+- Tests locaux sur l'état audité : `npm test` ✅ exit 0 (377 contrôles, sécurité 56/56,
+  `[HTTP-SERVER]`, `[APK-BINARY]`, `[UI-GLYPHS]`, `[APPLINKS-PRIVACY]` verts),
+  `npm run test:admin` ✅ exit 0 (admin 18/18 + UI + Vercel 11/11, malgré les promotions republiées
+  occupant toujours batterie n°2/n°3) ; balayage secrets (aucune clé privée ni JWT réel),
+  `javascript:` (aucun en code livré) et CSP sans écart.
+- Bump v3.7.24 / versionCode 398 ; CI `build-apk.yml` run `53109413268` ✅ au premier passage
+  (toolchain Maven, APK signé et certificat épinglé vérifiés, suite complète + admin rejouées
+  en CI) → commit bot `0d7dfc8` : APK 5 603 586 o, SHA-256
+  `c42537043ba5c540f1fb5decc6d3f15ca2f54c969fbe8038f91398591abe9337` ;
+  déclencheur push TEMP retiré (workflow revenu à l'identique de `main`).
+- Publication du tag `v3.7.24` en attente d'approbation de fusion de la PR (rien n'est fusionné
+  sans accord explicite).
+- Legacy inchangé : `update-stable.json` (3.3.6) et `update.json` (3.3.5) toujours servis — à déprécier si confirmé.
