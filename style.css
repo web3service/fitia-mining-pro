@@ -2064,6 +2064,8 @@ main::-webkit-scrollbar { display: none; }
   align-items: center;
   gap: 7px;
 }
+/* Aligne le bouton d'achat en bas de carte, même quand la grille étire une carte décorée plus haute (ex. Bonne année) */
+.battery-shop-item .btn-primary { margin-top: auto; }
 .battery-name { font-weight: 700; font-size: 0.9rem; }
 .battery-price { color: var(--primary); font-weight: 800; font-family: 'JetBrains Mono', monospace; }
 
