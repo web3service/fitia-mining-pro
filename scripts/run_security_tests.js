@@ -1800,7 +1800,7 @@ function httpRequest(port, method, reqPath) {
           avatars: ['assets/avatars/man-3d-1.webp', 'assets/avatars/team-1.svg', uploadedAvatar],
           avatarFraming: { 'assets/avatars/man-3d-1.webp': { scale: 150, x: 10, y: -10 } },
           startsAt: '2026-10-01T00:00:00Z',
-          expiresAt: '2026-12-31T23:59:59Z'
+          expiresAt: '2099-12-31T23:59:59Z'
         };
         const manifest = {
           enabled: true,
@@ -1810,7 +1810,7 @@ function httpRequest(port, method, reqPath) {
             { ...safe, id: 'disabled', enabled: false },
             { ...safe, id: 'bad-enabled', enabled: 'false' },
             { ...safe, id: 'expired', expiresAt: '2026-01-01T00:00:00Z' },
-            { ...safe, id: 'future', startsAt: '2027-01-01T00:00:00Z' },
+            { ...safe, id: 'future', startsAt: '2099-01-01T00:00:00Z' },
             { ...safe, id: 'bad-category', category: 'unknown' },
             { ...safe, id: 'bad-date', expiresAt: 'date-invalide' },
             { ...safe, id: 'bad-theme', theme: 'injected-theme' },
