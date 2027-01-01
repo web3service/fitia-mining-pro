@@ -206,3 +206,27 @@ déclencheur push TEMP (retiré ensuite).
 - Publication du tag `v3.7.24` en attente d'approbation de fusion de la PR (rien n'est fusionné
   sans accord explicite).
 - Legacy inchangé : `update-stable.json` (3.3.6) et `update.json` (3.3.5) toujours servis — à déprécier si confirmé.
+
+## Mise à jour — audit v3.7.25 (2027-01-01)
+
+- Branche `arena/8226e48a-fitia-mining-pro` depuis `888051c` (fusion de la v3.7.24) ; audit
+  frais avant bump.
+- Correctif UI (boutique, session Batteries) : le bouton d'achat d'une carte batterie décorée
+  (ex. « Bonne année 2027 », `padding-top` réservé au badge) restait remonté, alors que la carte
+  voisine de la même rangée avait son bouton en bas. Règle CSS ciblée
+  `.battery-shop-item .btn-primary { margin-top: auto; }` (`style.css`) : aucun changement
+  applicatif ni de donnée, les décorations et promotions publiées sont inchangées.
+- `npm audit` : **0 vulnérabilité**.
+- Tests locaux : `npm test` ✅ exit 0 (377 contrôles, sécurité 56/56, serveur de test sur
+  le port 8080 requis pour `[HTTP-SERVER]`) ; `npm run test:admin` ✅ exit 0 (admin 18/18 + UI +
+  Vercel 11/11). Balayage secrets (seuls les noms de rôles SQL `service_role` apparaissent, aucune
+  clé), `javascript:` et CSP sans écart dans le diff.
+- Bump v3.7.25 / versionCode 399 ; CI `build-apk.yml` run `53135943417` ✅ (build signé, certificat
+  épinglé vérifié, suite complète + admin rejouées en CI) → commit bot `89961a9` : APK 5 603 587 o,
+  SHA-256 `82de3b0ae26a3284b3c22f0eaf292e48f423147f3241a05011da2824d3d370c3`. Vérifié localement
+  (`git pull --ff-only` + `sha256sum` identiques au manifeste).
+- Déclencheur push TEMP retiré (revert `0fa1903`) : `build-apk.yml` identique à `main`.
+- Publication du tag `v3.7.25` en attente d'approbation de fusion de la PR (rien n'est fusionné
+  sans accord explicite).
+- Legacy inchangé : `update-stable.json` (3.3.6) et `update.json` (3.3.5) toujours servis, volontairement
+  figés (voir section 3.7.24).
